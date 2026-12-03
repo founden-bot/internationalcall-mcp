@@ -72,3 +72,9 @@ InternationalCall.co is not affiliated with the organisations whose numbers it l
 ## Contact
 
 hello@internationalcall.co
+## Public REST API, Browser Extension & Embeddable Widget
+
+- **Free REST API & OpenAPI 3.1**: [internationalcall.co/docs/api](https://internationalcall.co/docs/api) (`/api/v1/lookup`, `/api/v1/dialing`, `/api/v1/rates`, `/openapi.json`, CORS enabled, no API key).
+- **Click-to-Call Browser Extension (Chrome, Edge, Firefox)**: [github.com/founden-bot/internationalcall-browser-extension](https://github.com/founden-bot/internationalcall-browser-extension) / [internationalcall.co/extension](https://internationalcall.co/extension).
+- **Embeddable Directory Widget (CC BY 4.0)**: [internationalcall.co/embed](https://internationalcall.co/embed) and [Hugging Face Space](https://huggingface.co/spaces/internationalcall/call-home-from-abroad).
+- **Data-Only Travel eSIM Calling Guide**: [internationalcall.co/call/make-calls-with-data-only-esim](https://internationalcall.co/call/make-calls-with-data-only-esim).
