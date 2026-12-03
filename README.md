@@ -78,3 +78,15 @@ hello@internationalcall.co
 - **Click-to-Call Browser Extension (Chrome, Edge, Firefox)**: [github.com/founden-bot/internationalcall-browser-extension](https://github.com/founden-bot/internationalcall-browser-extension) / [internationalcall.co/extension](https://internationalcall.co/extension).
 - **Embeddable Directory Widget (CC BY 4.0)**: [internationalcall.co/embed](https://internationalcall.co/embed) and [Hugging Face Space](https://huggingface.co/spaces/internationalcall/call-home-from-abroad).
 - **Data-Only Travel eSIM Calling Guide**: [internationalcall.co/call/make-calls-with-data-only-esim](https://internationalcall.co/call/make-calls-with-data-only-esim).
+
+
+### Dedicated overseas calling guides
+- [Call the IRS from abroad (+1 267-941-1000)](https://internationalcall.co/call/irs-from-abroad)
+- [Call USCIS from outside the US (+1 212-620-3418)](https://internationalcall.co/call/uscis-from-abroad)
+- [Call Social Security & Medicare from abroad](https://internationalcall.co/call/social-security-from-abroad)
+- [Call HMRC from abroad (+44 overseas numbers)](https://internationalcall.co/call/hmrc-from-abroad)
+- [Call UK State Pension & DWP International Pension Centre](https://internationalcall.co/call/dwp-pension-from-abroad)
+- [Call the CRA & Service Canada from abroad](https://internationalcall.co/call/cra-from-abroad)
+- [Call the ATO & Centrelink from overseas (+61 numbers)](https://internationalcall.co/call/ato-centrelink-from-abroad)
+- [Make phone calls with a data-only travel eSIM](https://internationalcall.co/call/make-calls-with-data-only-esim)
+- [Call a landline or mobile over Wi-Fi (no SIM card)](https://internationalcall.co/call/call-landline-over-wifi)
