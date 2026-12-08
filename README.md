@@ -90,3 +90,10 @@ hello@internationalcall.co
 - [Call the ATO & Centrelink from overseas (+61 numbers)](https://internationalcall.co/call/ato-centrelink-from-abroad)
 - [Make phone calls with a data-only travel eSIM](https://internationalcall.co/call/make-calls-with-data-only-esim)
 - [Call a landline or mobile over Wi-Fi (no SIM card)](https://internationalcall.co/call/call-landline-over-wifi)
+
+
+### 4. `check_toll_free_from_abroad` (added in v1.4.0)
+Checks whether a toll-free number (US/Canada 1-800/888/877/866/855/844/833, UK 0800/0808, Australia 1800/1300, Mexico 800, Colombia 01-8000) works from outside its home country, returns the browser-calling rate on InternationalCall.co, and matches any verified official overseas geographic alternative in our directory.
+
+- Complete machine-readable reference: https://internationalcall.co/llms-full.txt
+- Open CC BY 4.0 calling rates CSV: https://github.com/founden-bot/international-dialing-codes/blob/main/international-calling-rates.csv
