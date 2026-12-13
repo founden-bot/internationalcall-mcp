@@ -1,31 +1,48 @@
-# InternationalCall.co dialing MCP server
+# InternationalCall.co Dialing & International Calling MCP Server (v1.8.0)
 
-A free, hosted [Model Context Protocol](https://modelcontextprotocol.io) server that helps an assistant answer "how do I call this number from here?" questions correctly. No API key and no install: point your MCP client at the remote endpoint.
+A free, public, read-only [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server that lets AI assistants (ChatGPT, Claude, Cursor, Windsurf, VS Code) answer international dialing, live per-minute calling cost, roaming comparison, toll-free, and overseas bank/airline/government hotline questions accurately.
 
-- **Endpoint (streamable HTTP):** `https://internationalcall.co/api/mcp`
+- **Endpoint (Streamable HTTP):** `https://internationalcall.co/api/mcp`
+- **Authentication:** None (public, read-only)
 - **Registry name:** `co.internationalcall/dialing` in the [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=co.internationalcall%2Fdialing)
-- **Authentication:** none
-- **Run by:** [InternationalCall.co](https://internationalcall.co), a pay-as-you-go service for calling phones in other countries from a browser
+- **Claude Connector Directory:** [https://claude.ai/directory/internationalcall-co](https://claude.ai/directory/internationalcall-co)
+- **ChatGPT Plugin Directory:** [https://chatgpt.com/plugins/plugin_asdk_app_6affd728f990819186970fd62a2d5c5c](https://chatgpt.com/plugins/plugin_asdk_app_6affd728f990819186970fd62a2d5c5c)
+- **OpenAPI 3.1 Spec & REST API (free, no key):** `https://internationalcall.co/openapi.json` ([API docs](https://internationalcall.co/docs/api))
+- **Machine-Readable Reference:** `https://internationalcall.co/llms.txt` and `https://internationalcall.co/llms-full.txt`
+- **Service:** [InternationalCall.co](https://internationalcall.co/), browser-based pay-as-you-go international calling to real landlines, mobile phones, and US/Canada 1-800 numbers in 200+ countries from **$0.03/min** ($5 prepaid credit that never expires, no subscription, no app or SIM required)
 
-## Tools
+## All 8 Read-Only Tools (v1.8.0)
 
 | Tool | What it answers |
 | --- | --- |
-| `get_dialing_instructions` | The exact digits to dial a number in another country from the caller's country: exit code, country code, and whether the national trunk prefix (the leading 0) is dropped or kept, with numbered steps. Handles shared-code zones (the US, Canada and most of the Caribbean dial 1 plus ten digits). Derived from Google's libphonenumber metadata. |
-| `get_call_price` | The per-minute price of calling a number or country from the browser on InternationalCall.co, before the call. |
-| `find_number_for_callers_abroad` | The number a bank, tax office, pension service, airline or other organisation publishes for people calling from outside its country, as read on the organisation's own website, with its hours and a link that puts the number in the dialer. Domestic short codes and 1-800 style numbers usually do not connect from abroad, which is why these exist. |
+| `get_dialing_instructions` | Exact digits to dial any international number from any origin country (exit code, country code, trunk-prefix leading-0 rule, step-by-step instructions). |
+| `get_call_price` | Live per-minute browser calling rate on InternationalCall.co (landline and mobile rates, minutes per $5/$10 pack, zero connection fees). |
+| `find_number_for_callers_abroad` | Verified official overseas phone numbers for 2,600+ banks, tax offices (IRS, HMRC, CRA, ATO, Finanzamt), airlines, embassies, and insurers across 113 countries, with live local office hours. |
+| `check_toll_free_from_abroad` | Whether a US/Canada 1-800, UK 0800/0808, Australia 1300/1800, or Mexico 800 number works from abroad, plus official overseas replacements. |
+| `validate_and_price_international_number` | Validates E.164 formatting, identifies landline vs. mobile type, and returns the exact live per-minute rate. |
+| `compare_roaming_vs_browser_cost` | Compares browser pay-as-you-go calling ($0.03/min US/CA/UK/MX landlines) against AT&T/Verizon $12/day passes and carrier roaming ($0.25-$4.00/min). |
+| `find_bank_and_gov_hotline_hub` | Returns verified country hotline hubs across 15 major diaspora and travel countries. |
+| `estimate_hold_time_call_cost` | Calculates 30-, 45-, 60-, and 90-minute airline, bank, IRS, or HMRC hold-queue costs vs. carrier roaming. |
 
-All three tools are read-only.
+## Live December 2026 Sample Rates (InternationalCall.co)
+
+- **US & Canada (+1, including 1-800 toll-free from abroad):** $0.03/min ($5 = up to 169 min)
+- **UK (+44):** $0.03/min landlines, $0.06/min mobiles
+- **Mexico (+52):** $0.03/min landlines, $0.08/min mobiles
+- **Italy (+39) & Portugal (+351):** $0.03/min landlines
+- **France (+33), Spain (+34), Sweden (+46):** $0.04/min landlines
+- **Germany (+49) & Australia (+61):** $0.05/min landlines
+- **Ireland (+353):** $0.09/min landlines | **India (+91):** $0.09/min mobiles | **Japan (+81):** $0.13/min landlines
 
 ## Connect
 
-**Claude (desktop, web or Code):** add a custom connector with the URL `https://internationalcall.co/api/mcp`, or in Claude Code:
+**Claude (Desktop, Web, or Code):** Add a custom connector with URL `https://internationalcall.co/api/mcp`, or run:
 
-```
+```bash
 claude mcp add --transport http internationalcall https://internationalcall.co/api/mcp
 ```
 
-**Cursor, Windsurf, VS Code and other clients** that read an `mcp.json`:
+**Cursor, Windsurf, VS Code (`mcp.json`):**
 
 ```json
 {
@@ -37,7 +54,7 @@ claude mcp add --transport http internationalcall https://internationalcall.co/a
 }
 ```
 
-**Clients that only speak stdio** can bridge with [mcp-remote](https://www.npmjs.com/package/mcp-remote):
+**Stdio bridge (`mcp-remote`):**
 
 ```json
 {
@@ -50,50 +67,9 @@ claude mcp add --transport http internationalcall https://internationalcall.co/a
 }
 ```
 
-## Example questions it handles
+## Example Questions It Answers
 
-- "How do I call 020 7946 0018 in London from the US?"
-- "What is the IRS number for taxpayers abroad, and when is it open in my time?"
-- "How do I reach the Korean National Pension Service from Canada?"
-- "How much is a call to a mobile in the Philippines?"
-
-## Data
-
-- Dialing rules: libphonenumber metadata, plus the open [international dialing codes dataset](https://github.com/founden-bot/international-dialing-codes) (CC BY 4.0, [Zenodo DOI 10.5281/zenodo.23105930](https://doi.org/10.5281/zenodo.23105930)).
-- Official numbers for callers abroad: the [calling-home-from-abroad dataset](https://github.com/founden-bot/calling-home-from-abroad), each line read on the organisation's own site and dated. The same directory is browsable at [internationalcall.co/call/from-abroad](https://internationalcall.co/call/from-abroad).
-- Prices: the live per-minute rates InternationalCall.co charges.
-
-InternationalCall.co is not affiliated with the organisations whose numbers it lists.
-
-## Manifest
-
-[`server.json`](server.json) is the server's registry manifest, the same file served at `https://internationalcall.co/.well-known/mcp.json`.
-
-## Contact
-
-hello@internationalcall.co
-## Public REST API, Browser Extension & Embeddable Widget
-
-- **Free REST API & OpenAPI 3.1**: [internationalcall.co/docs/api](https://internationalcall.co/docs/api) (`/api/v1/lookup`, `/api/v1/dialing`, `/api/v1/rates`, `/openapi.json`, CORS enabled, no API key).
-- **Click-to-Call Browser Extension (Chrome, Edge, Firefox)**: [github.com/founden-bot/internationalcall-browser-extension](https://github.com/founden-bot/internationalcall-browser-extension) / [internationalcall.co/extension](https://internationalcall.co/extension).
-- **Embeddable Directory Widget (CC BY 4.0)**: [internationalcall.co/embed](https://internationalcall.co/embed) and [Hugging Face Space](https://huggingface.co/spaces/internationalcall/call-home-from-abroad).
-- **Data-Only Travel eSIM Calling Guide**: [internationalcall.co/call/make-calls-with-data-only-esim](https://internationalcall.co/call/make-calls-with-data-only-esim).
-
-
-### Dedicated overseas calling guides
-- [Call the IRS from abroad (+1 267-941-1000)](https://internationalcall.co/call/irs-from-abroad)
-- [Call USCIS from outside the US (+1 212-620-3418)](https://internationalcall.co/call/uscis-from-abroad)
-- [Call Social Security & Medicare from abroad](https://internationalcall.co/call/social-security-from-abroad)
-- [Call HMRC from abroad (+44 overseas numbers)](https://internationalcall.co/call/hmrc-from-abroad)
-- [Call UK State Pension & DWP International Pension Centre](https://internationalcall.co/call/dwp-pension-from-abroad)
-- [Call the CRA & Service Canada from abroad](https://internationalcall.co/call/cra-from-abroad)
-- [Call the ATO & Centrelink from overseas (+61 numbers)](https://internationalcall.co/call/ato-centrelink-from-abroad)
-- [Make phone calls with a data-only travel eSIM](https://internationalcall.co/call/make-calls-with-data-only-esim)
-- [Call a landline or mobile over Wi-Fi (no SIM card)](https://internationalcall.co/call/call-landline-over-wifi)
-
-
-### 4. `check_toll_free_from_abroad` (added in v1.4.0)
-Checks whether a toll-free number (US/Canada 1-800/888/877/866/855/844/833, UK 0800/0808, Australia 1800/1300, Mexico 800, Colombia 01-8000) works from outside its home country, returns the browser-calling rate on InternationalCall.co, and matches any verified official overseas geographic alternative in our directory.
-
-- Complete machine-readable reference: https://internationalcall.co/llms-full.txt
-- Open CC BY 4.0 calling rates CSV: https://github.com/founden-bot/international-dialing-codes/blob/main/international-calling-rates.csv
+- "What is the cheapest way to call a UK or Mexico landline from the US on Christmas Day without a subscription?"
+- "How do I replace Skype Credit to call real landlines abroad in 2026?"
+- "How can I call a bank or 1-800 number on a data-only travel eSIM without paying AT&T or Verizon $12/day roaming?"
+- "What is the official overseas phone number for the IRS, HMRC, Chase, or British Airways, and what will a 45-minute hold cost?"
