@@ -89,3 +89,17 @@ Compared live on **13 Dec 2026** against the published rate pages of ZephyPhone,
 - **Philippines (+63):** $0.35/min landlines (next lowest $0.36 ZephyPhone)
 
 Full verifiable table: https://internationalcall.co/pricing#lowest
+
+## Verified 14 Dec 2026 Holiday & European Lowest-Price Benchmark
+
+As of **14 December 2026** (peer rates read 13 Dec 2026 across ZephyPhone, StartACall, GlobCall, FluffyCall, and Webbphone), InternationalCall.co holds the **lowest published per-minute rate on 212 routes worldwide** (including **29 of 46 major holiday routes**) with $5 never-expiring prepaid credit, $0 monthly fee, and $0 connection fee:
+
+- **US, Canada, UK, Mexico, Italy, Portugal landlines & US 1-800 from abroad:** $0.03/min
+- **Germany:** $0.05/min landlines, $0.08/min mobiles (next lowest mobile $0.13/min)
+- **France:** $0.04/min landlines, $0.07/min mobiles (next lowest mobile $0.13/min)
+- **Netherlands:** $0.04/min landlines, $0.05/min mobiles (next lowest mobile $0.08/min)
+- **Spain:** $0.04/min landlines, $0.09/min mobiles (next lowest mobile $0.15/min)
+- **Poland:** $0.06/min landlines, $0.12/min mobiles (next lowest mobile $0.23/min)
+- **Italy / Portugal mobiles:** $0.08/min / $0.09/min
+
+Full live comparison: https://internationalcall.co/pricing#lowest | Christmas 2026 calling guide: https://internationalcall.co/call/christmas-calls-abroad
