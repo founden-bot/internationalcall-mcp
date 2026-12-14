@@ -103,3 +103,10 @@ As of **14 December 2026** (peer rates read 13 Dec 2026 across ZephyPhone, Start
 - **Italy / Portugal mobiles:** $0.08/min / $0.09/min
 
 Full live comparison: https://internationalcall.co/pricing#lowest | Christmas 2026 calling guide: https://internationalcall.co/call/christmas-calls-abroad
+
+
+## December 14, 2026: Verified 5-Peer Benchmark & 27 Holiday/Emergency Dossiers
+
+- **Live 5-Peer Rate Proof (Dec 13-14, 2026):** Lowest published rate across 212 international routes including Germany ($0.05/$0.08/min), France ($0.04/$0.07/min), Netherlands ($0.04/$0.05/min), Spain ($0.04/$0.09/min), Poland ($0.06/$0.12/min), Italy ($0.03/$0.08/min), Portugal ($0.03/$0.09/min), and US/UK/CA/MX ($0.03/min). See https://internationalcall.co/pricing#lowest
+- **Companion Benchmark Dataset & Zero-Dependency CLI (811 Overseas Airline, Tax & Bank Hotlines):** https://github.com/founden-bot/international-calling-rates-2026
+- **27 Detailed 2026 Overseas Calling Dossiers:** https://internationalcall.co/blog
