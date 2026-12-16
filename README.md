@@ -1,5 +1,7 @@
 # InternationalCall.co Dialing & International Calling MCP Server (v1.8.0)
 
+[![InternationalCall.co MCP connector](https://glama.ai/mcp/connectors/co.internationalcall/dialing/badges/score.svg)](https://glama.ai/mcp/connectors/co.internationalcall/dialing)
+
 A free, public, read-only [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server that lets AI assistants (ChatGPT, Claude, Cursor, Windsurf, VS Code) answer international dialing, live per-minute calling cost, roaming comparison, toll-free, and overseas bank/airline/government hotline questions accurately.
 
 - **Endpoint (Streamable HTTP):** `https://internationalcall.co/api/mcp`
