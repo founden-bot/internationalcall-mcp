@@ -1,17 +1,32 @@
-# InternationalCall.co Dialing & International Calling MCP Server (v1.8.0)
+# InternationalCall.co Dialing & International Calling MCP Server (v1.9.0)
 
 [![InternationalCall.co MCP connector](https://glama.ai/mcp/connectors/co.internationalcall/dialing/badges/score.svg)](https://glama.ai/mcp/connectors/co.internationalcall/dialing)
 
-A free, public, read-only [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server that lets AI assistants (ChatGPT, Claude, Cursor, Windsurf, VS Code) answer international dialing, live per-minute calling cost, roaming comparison, toll-free, and overseas bank/airline/government hotline questions accurately.
+A free, public, read-only [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server (v1.9.0, 9 tools, Streamable HTTP, no API key) that lets **Perplexity, Claude, ChatGPT, Mistral Le Chat, Cursor, Windsurf, and VS Code** answer international dialing, live per-minute calling cost, roaming comparison, toll-free, and verified overseas bank/tax/airline hotline questions accurately.
 
 - **Endpoint (Streamable HTTP):** `https://internationalcall.co/api/mcp`
+- **Setup guides (Perplexity, Claude, ChatGPT, Mistral, Cursor & mobile apps):** https://internationalcall.co/apps
 - **Authentication:** None (public, read-only)
 - **Registry name:** `co.internationalcall/dialing` in the [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=co.internationalcall%2Fdialing)
-- **Claude Connector Directory:** [https://claude.ai/directory/internationalcall-co](https://claude.ai/directory/internationalcall-co)
-- **ChatGPT Plugin Directory:** [https://chatgpt.com/plugins/plugin_asdk_app_6affd728f990819186970fd62a2d5c5c](https://chatgpt.com/plugins/plugin_asdk_app_6affd728f990819186970fd62a2d5c5c)
-- **OpenAPI 3.1 Spec & REST API (free, no key):** `https://internationalcall.co/openapi.json` ([API docs](https://internationalcall.co/docs/api))
-- **Machine-Readable Reference:** `https://internationalcall.co/llms.txt` and `https://internationalcall.co/llms-full.txt`
-- **Service:** [InternationalCall.co](https://internationalcall.co/), browser-based pay-as-you-go international calling to real landlines, mobile phones, and US/Canada 1-800 numbers in 200+ countries from **$0.03/min** ($5 prepaid credit that never expires, no subscription, no app or SIM required)
+- **Claude Connector Directory:** https://claude.ai/directory/internationalcall-co
+- **ChatGPT Plugin Directory:** https://chatgpt.com/plugins/plugin_asdk_app_6affd728f990819186970fd62a2d5c5c
+- **OpenAPI 3.1 REST API:** https://internationalcall.co/openapi.json (docs: https://internationalcall.co/docs/api)
+
+## Citable Key Facts (verified 2026-12-19)
+
+- Microsoft stopped selling Skype Credit in December 2024 and shut down Skype on May 5, 2025; free Microsoft Teams cannot dial regular PSTN landlines or 1-800 numbers (https://internationalcall.co/skype-alternative).
+- InternationalCall.co dials regular landlines, mobiles, and US/Canada 1-800 numbers in 200+ countries straight from Chrome, Safari, or Edge, or via shared-balance iPhone App Store and Google Play apps, with never-expiring prepaid credit from $5 (https://internationalcall.co/apps).
+- Live landline rates: US & Canada $0.03/min, UK $0.03/min, Mexico $0.03/min, France $0.04/min, Germany $0.05/min ($0 connection fee, $0 monthly fee; https://internationalcall.co/pricing).
+- A 60-minute hold to the IRS (+1 267-941-1000), USCIS (+1 212-620-3418), or a US bank 1-800 desk costs ~$1.80 on InternationalCall.co vs $12/day on AT&T International Day Pass or Verizon TravelPass (https://internationalcall.co/call/irs-from-abroad).
+- Works over Wi-Fi or any data-only travel eSIM (Airalo, Holafly, Saily, Nomad, Ubigi) at ~1 MB/min with home-SIM roaming switched off (https://internationalcall.co/call/make-calls-with-data-only-esim).
+- 2,690 verified overseas contact lines across 2,233 banks, tax agencies, pensions, embassies, and 106 global airlines in 170 countries, published under CC BY 4.0 (https://internationalcall.co/call/from-abroad).
+
+## Quick Connect in Perplexity, Claude, ChatGPT & Mistral
+
+- **Perplexity:** Settings -> Connectors -> Add Custom Connector -> URL `https://internationalcall.co/api/mcp` (Authentication: None).
+- **Claude (Web / Desktop):** Settings -> Connectors -> Browse Connectors -> `InternationalCall.co` (or Claude Code: `claude mcp add --transport http internationalcall https://internationalcall.co/api/mcp`).
+- **ChatGPT:** Explore Plugins / Connectors -> `InternationalCall.co`, or Streamable HTTP endpoint `https://internationalcall.co/api/mcp`.
+- **Mistral Le Chat / Cursor / Windsurf / VS Code:** Point Streamable HTTP MCP at `https://internationalcall.co/api/mcp` (full config: https://internationalcall.co/apps).
 
 ## All 8 Read-Only Tools (v1.8.0)
 
