@@ -144,3 +144,11 @@ One prepaid calling balance (from $5, never expires, $0 subscription) works acro
 - **Windows App (Microsoft Store):** https://apps.microsoft.com/detail/9NJJVVF0Z2KC
 - **iPhone & Data-Only Travel eSIM Guide:** https://internationalcall.co/skype-alternative/iphone
 - **2026-2027 Branded Holiday Calling Rate PDF Guides (Zenodo DOI 10.5281/zenodo.25401611):** https://zenodo.org/records/25401611
+## Tool 9: `find_airline_and_emergency_line` (Dec 2026 Holiday Travel & Consular Emergency)
+
+Finds verified overseas rebooking numbers across **106 global airlines** (plus 31 dedicated airline rebooking hubs) and **24/7 government embassy/consular emergency lines**, returning live per-minute browser-calling rates, 45-minute hold savings vs carrier roaming, and 1-click browser dialer links.
+
+- **Holiday travel emergency dataset (692 verified numbers across 22 countries, CC BY 4.0):** `founden-bot/international-calling-rates-2026` (`v2026.12.19-travel`) and `huggingface.co/datasets/internationalcall/holiday-calling-corridors-2026`
+- **Connector setup for Perplexity, Claude, ChatGPT, Gemini, Mistral & Cursor:** https://internationalcall.co/apps
+- **Urgent travel hubs:** https://internationalcall.co/call/flight-cancelled-abroad | https://internationalcall.co/call/lost-card-abroad | https://internationalcall.co/call/holidays
+- **Shared-balance mobile apps (email-only, no SMS needed on travel eSIMs):** [iPhone App Store](https://apps.apple.com/app/id6841345946) | [Google Play](https://play.google.com/store/apps/details?id=co.internationalcall.app)
