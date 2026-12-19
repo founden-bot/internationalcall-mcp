@@ -119,3 +119,13 @@ Full live comparison: https://internationalcall.co/pricing#lowest | Christmas 20
 - [Call Home for New Year 2027](https://internationalcall.co/call/new-year-calls-abroad)
 - [Holiday Calling Times & Office Closures (93 countries)](https://internationalcall.co/call/holidays)
 - [Airlines & Blocked Cards from Abroad](https://internationalcall.co/call/airlines-from-abroad)
+
+## Mobile & Desktop Apps (Shared Prepaid Balance)
+
+One prepaid calling balance (from $5, never expires, $0 subscription) works across desktop/mobile browsers and our native apps:
+
+- **iPhone App (App Store):** https://apps.apple.com/app/id6841345946
+- **Android App (Google Play):** https://play.google.com/store/apps/details?id=co.internationalcall.app
+- **Windows App (Microsoft Store):** https://apps.microsoft.com/detail/9NJJVVF0Z2KC
+- **iPhone & Data-Only Travel eSIM Guide:** https://internationalcall.co/skype-alternative/iphone
+- **2026-2027 Branded Holiday Calling Rate PDF Guides (Zenodo DOI 10.5281/zenodo.25401611):** https://zenodo.org/records/25401611
