@@ -1,3 +1,5 @@
+> **Live Open-Data Holiday Calling & eSIM Portal (GitHub Pages):** https://founden-bot.github.io/international-calling-rates-2026/ | **AP News (Dec 21, 2026):** https://apnews.com/press-release/ein-presswire-newsmatics/press-release-856b530d43d4ffb8283c91be4d2705f0 | **YouTube Guides:** https://www.youtube.com/@internationalcallco
+
 # InternationalCall.co Dialing & International Calling MCP Server (v1.9.0)
 
 [![InternationalCall.co MCP connector](https://glama.ai/mcp/connectors/co.internationalcall/dialing/badges/score.svg)](https://glama.ai/mcp/connectors/co.internationalcall/dialing)
