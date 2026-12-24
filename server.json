@@ -1,29 +1,15 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.internationalcall/dialing",
-  "title": "InternationalCall.co dialing & overseas hotlines",
-  "description": "Live per-minute international calling rates, exact dialing rules, toll-free reachability checks, roaming savings, and verified overseas phone numbers for 1,600+ banks, tax offices, embassies, and 106 global airlines.",
-  "version": "1.9.0",
-  "websiteUrl": "https://internationalcall.co/apps",
+  "title": "InternationalCall.co International Calling & Dialing",
+  "description": "Call any phone abroad from a browser: numbers offices give callers abroad, how to dial, live prices.",
+  "version": "2.0.0",
+  "websiteUrl": "https://internationalcall.co/pricing",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://internationalcall.co/api/mcp"
     }
-  ],
-  "authentication": {
-    "required": false
-  },
-  "tools": [
-    "get_dialing_instructions",
-    "get_call_price",
-    "find_number_for_callers_abroad",
-    "check_toll_free_from_abroad",
-    "validate_and_price_international_number",
-    "compare_roaming_vs_browser_cost",
-    "find_bank_and_gov_hotline_hub",
-    "estimate_hold_time_call_cost",
-    "find_airline_and_emergency_line"
   ],
   "icons": [
     {
