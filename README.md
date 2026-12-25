@@ -62,6 +62,18 @@ claude mcp add --transport http internationalcall https://internationalcall.co/a
 }
 ```
 
+## Multilingual calling corridors and overseas institution hubs
+
+Besides English, dedicated browser dialers, rate pages, and verified bank, consulate, and government-office guides are published in six major expat and diaspora languages (plus Italian, Dutch, Polish, Japanese, and Korean):
+
+- **Español (`/es`, 26 corridors):** https://internationalcall.co/es | [USCIS, IRS y Seguro Social](https://internationalcall.co/es/llamar/uscis-irs-desde-el-extranjero) | [Bancos de España y consulados (+34)](https://internationalcall.co/es/llamar/bancos-espana-desde-el-extranjero)
+- **Português (`/pt`, 15 corridors):** https://internationalcall.co/pt | [Bancos no Brasil (+55)](https://internationalcall.co/pt/ligar/bancos-brasil-do-exterior) | [Bancos, Finanças e AIMA em Portugal (+351)](https://internationalcall.co/pt/ligar/bancos-portugal-do-exterior)
+- **Français (`/fr`, 14 corridors):** https://internationalcall.co/fr | [Banques françaises, Ameli et CNAV (+33)](https://internationalcall.co/fr/appeler-depuis-etranger) | [Appeler les États-Unis](https://internationalcall.co/fr/appeler/etats-unis)
+- **Deutsch (`/de`, 14 corridors):** https://internationalcall.co/de | [Deutsche Banken, Behörden & 116 116 (+49)](https://internationalcall.co/de/aus-dem-ausland-anrufen) | [In die USA anrufen](https://internationalcall.co/de/anrufen/usa)
+- **Tagalog (`/tl`, 12 OFW corridors):** https://internationalcall.co/tl | [Bangko, SSS, Pag-IBIG at PhilHealth (+63)](https://internationalcall.co/tl/tawag-sa-bangko-at-embahada)
+- **العربية (`/ar`, 14 corridors, RTL):** https://internationalcall.co/ar | [البنوك والسفارات والضمان الاجتماعي من الخارج](https://internationalcall.co/ar/ittisal-min-alkharij)
+- **Full machine-readable reference:** https://internationalcall.co/llms.txt and https://internationalcall.co/llms-full.txt
+
 ## Good to know
 
 - Calls are placed from any country outside the United States and its territories. A person inside the US gets the digits for their own phone.
