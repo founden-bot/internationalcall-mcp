@@ -74,6 +74,16 @@ Besides English, dedicated browser dialers, rate pages, and verified bank, consu
 - **العربية (`/ar`, 14 corridors, RTL):** https://internationalcall.co/ar | [البنوك والسفارات والضمان الاجتماعي من الخارج](https://internationalcall.co/ar/ittisal-min-alkharij)
 - **Full machine-readable reference:** https://internationalcall.co/llms.txt and https://internationalcall.co/llms-full.txt
 
+## Open CC BY 4.0 Feeds, 24-Country Toll-Free Tests & Interactive Spaces
+
+For Perplexity, Claude, Gemini, RAG pipelines, and browser-based lookup without MCP:
+
+- **Crawlable CC BY 4.0 Reference Feeds:** https://internationalcall.co/feeds (`/feeds/calling-rates.json`, `/feeds/hotlines.json`, `/feeds/domestic-toll-free-tests.json`, `/feeds/hotlines.md`)
+- **Interactive 3,088-Line Bank, Airline & Tax Hotline Finder:** https://internationalcall.co/call/hotline-finder
+- **24-Country 86-Call Domestic Toll-Free Reachability Dataset (0800/1-800/1588/0120/900/444/9200):** https://internationalcall.co/call/international-toll-free-from-abroad | [Zenodo DOI 10.5281/zenodo.25646486](https://zenodo.org/records/25646487) | [Hugging Face Dataset](https://huggingface.co/datasets/internationalcall/domestic-toll-free-reachability-abroad-2026)
+- **Live Interactive Hugging Face Spaces:** [24-Country 0800/1588/444 Checker](https://huggingface.co/spaces/internationalcall/global-0800-1588-444-reachability) | [Post-Skype 207-Country Calculator](https://huggingface.co/spaces/internationalcall/skype-credit-alternative-calculator) | [3,088-Line Hotline Finder](https://huggingface.co/spaces/internationalcall/overseas-bank-tax-airline-hotline-finder)
+- **13 Native-Language Domestic Toll-Free Guides:** DE 0800 (`/de/0800-nummer-aus-dem-ausland`), ES 900 (`/es/llamar/900-desde-el-extranjero`), ES LATAM 800 (`/es/llamar/800-0800-desde-el-extranjero`), FR 3646/3939/3960 (`/fr/3646-3939-3960-depuis-etranger`), IT 800 (`/it/chiamare-800-dall-estero`), JA 0120/0570 (`/ja/kaigai-kara-0120-0570`), KO 1588/1599 (`/ko/haeoe-1588-1599`), NL/BE 0800 (`/nl/0800-bellen-uit-het-buitenland`), PL 800 (`/pl/polskie-800-z-zagranicy`), PT BR 0800 (`/pt/ligar/0800-brasil-do-exterior`), TL PH 1-800-10 (`/tl/tawag-1800-mula-sa-abroad`), TR 444/0850 (`/tr/yurtdisindan-444-0850-arama`), AR 9200/800 (`/ar/ittisal-9200-min-alkharij`)
+
 ## Good to know
 
 - Calls are placed from any country outside the United States and its territories. A person inside the US gets the digits for their own phone.
