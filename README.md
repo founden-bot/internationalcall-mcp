@@ -29,6 +29,16 @@ A public, read-only [Model Context Protocol](https://modelcontextprotocol.io) se
 - "I live in Spain. What number do I call HMRC on for Self Assessment?"
 - "I got IRS letter 5447C and live in Portugal. Which number is it?"
 
+## Install the calling-abroad skill
+
+For assistants that support Agent Skills, [calling-abroad](skills/calling-abroad/SKILL.md) can look up an overseas office line, explain how to dial a family landline or estimate the cost of a long hold. It uses public, read-only HTTPS requests and works without an MCP connection. The caller decides whether to dial.
+
+```sh
+npx skills add founden-bot/internationalcall-mcp --skill calling-abroad
+```
+
+Try asking “I’m in Spain. Which HMRC number handles Self Assessment from abroad, what are its holiday hours, and what would 45 minutes on hold and 5 minutes talking cost?” You can also ask in Spanish, for example “¿A qué número del IRS puedo llamar desde México si el 1-800 no funciona?”
+
 ## Connect
 
 **Claude:** Settings, Connectors, Browse connectors, `InternationalCall.co`. In Claude Code:
@@ -37,7 +47,20 @@ A public, read-only [Model Context Protocol](https://modelcontextprotocol.io) se
 claude mcp add --transport http internationalcall https://internationalcall.co/api/mcp
 ```
 
-**Cursor, Windsurf, VS Code (`mcp.json`):**
+**VS Code** uses a `servers` key in `.vscode/mcp.json`. Merge this entry with existing servers.
+
+```json
+{
+  "servers": {
+    "internationalcall": {
+      "type": "http",
+      "url": "https://internationalcall.co/api/mcp"
+    }
+  }
+}
+```
+
+**Clients that use `mcpServers` and `url`, including Cursor**
 
 ```json
 {
