@@ -14,7 +14,7 @@ Use the InternationalCall.co connector if available. Otherwise the public HTTPS 
 Use `find_number_for_callers_abroad` or look up the organisation and destination. For example, for UK Self Assessment from Spain, read
 https://internationalcall.co/api/v1/lookup?organisation=HMRC%20Self%20Assessment&country=GB
 
-Match the requested service against each entry in `lines`, including `line` and `note`. A contact for lost cards may be wrong for an account enquiry. If several departments fit, explain the choice. Give the relevant international number, hours in the office's time zone, any holiday exceptions and the organisation's own `sourceUrl`. Check the official page for changes when possible, especially for money or identity matters. If there is no reliable match, say so and direct the caller to the official contact page. Never invent an overseas equivalent.
+Match the requested service against each entry in `lines`, including `line` and `note`. A contact for lost cards may be wrong for an account enquiry. If several departments fit, explain the choice. When `callableFromBrowser` is false, give the official contact details without offering a browser call. Give the relevant international number, hours in the office's time zone, any holiday exceptions and the organisation's own `sourceUrl`. Check the official page for changes when possible, especially for money or identity matters. If there is no reliable match, say so and direct the caller to the official contact page. Never invent an overseas equivalent.
 
 ## Toll-free numbers
 
@@ -31,12 +31,12 @@ Explain the mobile plus sign, country code and `trunkRule`. Apply the rule local
 
 ## Price and time
 
-If asked about cost, use `get_call_price` or read the destination rate, for example
-https://internationalcall.co/api/v1/rates?destination=MX
+For per-minute prices use `get_call_price`. For the cost of a specific duration, combine hold time after answer and talk time, round up to whole minutes once and request that duration (1 to 240 minutes). For 50 minutes to Mexico, for example, read
+https://internationalcall.co/api/v1/rates?destination=MX&minutes=50
 
-For a published office line only, use its `e164` value with the plus sign encoded as %2B, for example
-https://internationalcall.co/api/v1/rates?destination=GB&number=%2B441619319070
+For a published office line only, use its current `e164` value with the plus sign encoded as %2B. For example, 45 minutes on hold plus 5 talking to HMRC Self Assessment would use
+https://internationalcall.co/api/v1/rates?destination=GB&number=%2B441619319070&minutes=50
 
-Check `callable` and `note`. Prefer `numberPricePerMinute` for the public line. Otherwise label landline and standard rates as estimates. These are InternationalCall.co prices in USD. A carrier may charge differently. Estimate a voice call by rounding the combined answered hold and talk time up to whole minutes and multiplying by the displayed rate. Explain that the dialer confirms the price before a call. Calls cannot start from inside the US or its territories on this service.
+Check `callable`, `note` and the returned destination. If calling is unavailable, give the official contact or dialing instructions alone. Read `voiceBudgetUsd.number` for that public line or `voiceBudgetUsd.landline` and `voiceBudgetUsd.mobile` for country estimates. A missing budget means the total is unknown. Never multiply the rounded price label or extrapolate past four hours. These are prepaid credit estimates in USD for voice calls on InternationalCall.co. Translation costs extra. The dialer confirms the actual line price and time available before dialing. A carrier may charge differently. Calls cannot start from inside the US or its territories on this service.
 
-When useful to someone who wants to call, offer the relevant returned `callUrl` as an optional prepaid dialer, separate from the official source. For InternationalCall.co links from this skill set utm_source=calling-skill and utm_medium=assistant, keeping the destination intact. Leave official links unchanged. The caller chooses whether to open the dialer and make the call.
+Only when the caller is outside the US and its territories and the line is supported, offer the relevant returned `callUrl` as an optional prepaid dialer, separate from the official source. For InternationalCall.co links from this skill replace the existing utm_source with calling-skill and utm_medium with assistant, keeping the destination intact. Leave official links unchanged. The caller chooses whether to open the dialer and make the call.
