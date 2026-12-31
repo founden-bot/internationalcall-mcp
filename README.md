@@ -13,9 +13,9 @@ Look up an overseas number, check when the office opens and see what the call co
 
 ## Use Mistral Vibe to find a number from abroad
 
-1. Open [Connectors in Mistral](https://chat.mistral.ai/connections). Choose **New connector** and **Add custom connector**.
-2. Enter `InternationalCall` as the title and `https://internationalcall.co/api/mcp` as the server. Select **No Authentication**, then **Add connector**.
-3. Choose **Try now** or select InternationalCall in a new chat. Use a public office name or a published business number. Leave out personal details, account numbers and codes.
+1. In the workspace where you want to ask the question, open [Connectors in Mistral](https://chat.mistral.ai/connections). Choose **Add Connector** and **Custom MCP Connector**. Some accounts show **New connector** and **Add custom connector**. A shared workspace may need its administrator to do this.
+2. Name it `InternationalCall`, paste `https://internationalcall.co/api/mcp` into **Server URL** and choose **Connect**. If asked, select **No Authentication** and **Add connector**. No API key is needed.
+3. Choose **Try now** or select InternationalCall in a new chat. Give the country you’re calling from, the public office name and the department you need. Keep private phone numbers, tracking references, account details and codes out of the chat.
 
 Try a question about the call you need to make. The links open the corresponding directory if you prefer to look up the line yourself.
 
@@ -23,6 +23,9 @@ Try a question about the call you need to make. The links open the corresponding
 - [Airline](https://internationalcall.co/call/airlines-from-abroad?utm_source=github&utm_medium=guide&utm_campaign=mistral-calls&utm_content=airline) · “I need to change a British Airways booking from Spain. Which UK line handles bookings and what does a call cost per minute?”
 - [Tax office](https://internationalcall.co/call/tax-office-from-abroad?utm_source=github&utm_medium=guide&utm_campaign=mistral-calls&utm_content=tax) · “Estoy en México y el número 1-800 del IRS no funciona. ¿Qué número acepta llamadas del extranjero y a qué hora abre en Ciudad de México?”
 - [Consulate](https://internationalcall.co/call/consular-help-abroad?utm_source=github&utm_medium=guide&utm_campaign=mistral-calls&utm_content=consulate) · “How do I reach the Embassy of Ireland in London for a consular enquiry? Where can I check holiday closures?”
+- [USPS tracking](https://internationalcall.co/call/from-abroad/united-states/usps?to=US&n=18002221811&utm_source=github&utm_medium=guide&utm_campaign=mistral-calls&utm_content=parcel#call) · “Depuis la France, le 1-800-ASK-USPS ne passe pas. Quel service traite les problèmes de suivi d’un colis international ? Donne-moi la source, les horaires à Paris et le prix de l’appel.”
+
+For that last question, searching by the letters on the notice identifies general customer care. Ask for the **USPS tracking** department by name to find the separate package line. Check the last carrier on the notice before calling. The connector can find a public number and quote the call. It cannot see a parcel’s status.
 
 In a test about calling HMRC from Spain, Mistral returned the overseas Self Assessment line and identified the government source. Ask for the hours in your time zone and the rate for that specific line. If you choose to call through InternationalCall.co, a connected call uses prepaid credit, including time on hold. The person calling must be outside the US and its territories.
 
@@ -30,7 +33,7 @@ In a test about calling HMRC from Spain, Mistral returned the overseas Self Asse
 
 - `prepare_call` Checks a phone number and gives back a card with the number written correctly, the time where it rings and a button that opens the browser dialer with the number typed in. The person presses Call there.
 - `get_dialing_instructions` The exact digits to dial from one country to another: the exit code, the country code, and the number with its leading 0 dropped or kept.
-- `find_number_for_callers_abroad` The number a bank, tax office, pension office, airline, consulate or other organisation gives people calling from another country, with its hours and the page it was read on.
+- `find_number_for_callers_abroad` Find a bank, tax office, pension office, airline, consulate or delivery company by name or public phone number, including a spelling like 1-800-ASK-USPS. Returns the published number, hours and source for callers abroad.
 - `check_toll_free_from_abroad` Says whether a US or Canadian 1-800, UK 0800, Australian 1300 or 1800, Mexican 800 or Colombian 01-8000 number connects from another country, and which number to use when it does not.
 - `get_call_price` What a call to a country or a specific number costs per minute from a web browser.
 - `find_bank_and_gov_hotline_hub` For 15 countries: the lines its banks, tax office and other government offices answer from abroad, and which of its short and toll-free numbers do not connect from another country.
@@ -39,9 +42,7 @@ In a test about calling HMRC from Spain, Mistral returned the overseas Self Asse
 
 For assistants that support Agent Skills, [calling-abroad](skills/calling-abroad/SKILL.md) can look up an overseas office line, explain how to dial a family landline or estimate the cost of a long hold. It uses public, read-only HTTPS requests and works without an MCP connection. The caller decides whether to dial.
 
-```sh
-npx skills add founden-bot/internationalcall-mcp --skill calling-abroad
-```
+Select `calling-abroad` from the `founden-bot/internationalcall-mcp` repository in your skills manager, or copy the [skill folder](skills/calling-abroad) into your assistant’s skills directory.
 
 Try asking “I’m in Spain. Which HMRC number handles Self Assessment from abroad, what are its holiday hours, and what would 45 minutes on hold and 5 minutes talking cost?” You can also ask in Spanish, for example “¿A qué número del IRS puedo llamar desde México si el 1-800 no funciona?”
 
@@ -78,18 +79,7 @@ claude mcp add --transport http internationalcall https://internationalcall.co/a
 }
 ```
 
-**A client that only speaks stdio**
-
-```json
-{
-  "mcpServers": {
-    "internationalcall": {
-      "command": "npx",
-      "args": ["-y", "mcp-remote", "https://internationalcall.co/api/mcp"]
-    }
-  }
-}
-```
+**A client that only supports stdio** needs a local adapter for Streamable HTTP. Use your client’s approved adapter with `https://internationalcall.co/api/mcp` as the remote URL.
 
 ## Find an office in your language
 
