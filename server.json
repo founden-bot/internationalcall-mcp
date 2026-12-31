@@ -2,15 +2,32 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.internationalcall/dialing",
   "title": "InternationalCall.co International Calling & Dialing",
-  "description": "Call any phone abroad from a browser: numbers offices give callers abroad, how to dial, live prices.",
-  "version": "2.0.0",
-  "websiteUrl": "https://internationalcall.co/pricing",
+  "description": "Call any phone abroad from a browser (outside the US): verified numbers offices give callers abroad, how to dial, live per-minute rates, and OAuth 2.1 calling balance.",
+  "version": "2.1.0",
+  "websiteUrl": "https://internationalcall.co/apps",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://internationalcall.co/api/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://internationalcall.co/api/mcp/connect",
+      "authentication": {
+        "type": "oauth2"
+      }
     }
   ],
+  "authentication": {
+    "required": false,
+    "optional": [
+      "oauth2"
+    ],
+    "oauth2": {
+      "authorizationServer": "https://internationalcall.co/.well-known/oauth-authorization-server",
+      "protectedResource": "https://internationalcall.co/.well-known/oauth-protected-resource/api/mcp"
+    }
+  },
   "icons": [
     {
       "src": "https://internationalcall.co/brand/icon-512.png",

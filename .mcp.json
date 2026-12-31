@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "internationalcall": {
+      "type": "http",
+      "url": "https://internationalcall.co/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "internationalcall",
+  "version": "2.1.0",
+  "description": "Call any landline, mobile, bank, tax office, airline, or US/Canadian 1-800 number in 200+ countries straight from your browser (outside the US). Verify overseas numbers, check live per-minute rates and local office hours, prepare dialer links, and check calling credit with OAuth 2.1.",
+  "author": {
+    "name": "InternationalCall.co (O-mega Enterprise, Inc.)",
+    "email": "hello@internationalcall.co"
+  },
+  "homepage": "https://internationalcall.co/apps",
+  "repository": "https://github.com/founden-bot/internationalcall-mcp",
+  "license": "MIT",
+  "keywords": [
+    "international-calls",
+    "browser-calling",
+    "toll-free",
+    "1-800",
+    "expats",
+    "banks",
+    "tax-offices",
+    "airlines",
+    "dialing-codes",
+    "voip",
+    "mcp",
+    "cursor",
+    "grok"
+  ],
+  "logo": "assets/logo.svg"
+}

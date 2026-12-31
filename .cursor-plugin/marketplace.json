@@ -1,0 +1,17 @@
+{
+  "name": "internationalcall",
+  "owner": {
+    "name": "InternationalCall.co",
+    "email": "hello@internationalcall.co"
+  },
+  "metadata": {
+    "description": "InternationalCall.co: call landlines, mobiles, banks, tax offices, airlines, and US/Canadian 1-800 lines from abroad in your browser with live per-minute rates and OAuth 2.1 calling credit."
+  },
+  "plugins": [
+    {
+      "name": "internationalcall",
+      "source": "./",
+      "description": "Prepare international browser calls, look up 3,289+ verified overseas bank, tax office, embassy, and airline numbers, check toll-free reachability and live per-minute rates across 200+ countries, and check calling credit balance via OAuth 2.1 remote MCP."
+    }
+  ]
+}

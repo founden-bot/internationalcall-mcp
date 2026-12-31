@@ -1,0 +1,17 @@
+{
+  "name": "internationalcall",
+  "owner": {
+    "name": "InternationalCall.co",
+    "email": "hello@internationalcall.co"
+  },
+  "metadata": {
+    "description": "InternationalCall.co remote MCP plugin for calling overseas banks, tax offices, airlines, 1-800 lines, and landlines from abroad."
+  },
+  "plugins": [
+    {
+      "name": "internationalcall",
+      "source": "./",
+      "description": "Prepare international browser calls, verify 3,289+ overseas hotline numbers, check toll-free reachability and live per-minute rates, and check calling credit with OAuth 2.1."
+    }
+  ]
+}
