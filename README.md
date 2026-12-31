@@ -105,6 +105,21 @@ For Perplexity, Claude, Gemini, RAG pipelines, and browser-based lookup without 
 - **Live Interactive Hugging Face Spaces** [24-Country 0800/1588/444 Checker](https://huggingface.co/spaces/internationalcall/global-0800-1588-444-reachability) | [Post-Skype 207-Country Calculator](https://huggingface.co/spaces/internationalcall/skype-credit-alternative-calculator) | [Hotline Finder](https://huggingface.co/spaces/internationalcall/overseas-bank-tax-airline-hotline-finder)
 - **13 Native-Language Domestic Toll-Free Guides** DE 0800 (`/de/0800-nummer-aus-dem-ausland`), ES 900 (`/es/llamar/900-desde-el-extranjero`), ES LATAM 800 (`/es/llamar/800-0800-desde-el-extranjero`), FR 3646/3939/3960 (`/fr/3646-3939-3960-depuis-etranger`), IT 800 (`/it/numero-verde-dall-estero`), JA 0120/0570 (`/ja/kaigai-kara-0120-0570`), KO 1588/1599 (`/ko/haeoe-1588-jeonhwa`), NL/BE 0800 (`/nl/0800-0900-bellen-vanuit-buitenland`), PL 800 (`/pl/infolinia-800-801-z-zagranicy`), PT BR 0800 (`/pt/ligar/0800-do-exterior`), TL PH 1-800-10 (`/tl/tawag-1-800-mula-abroad`), TR 444/0850 (`/tr/yurtdisindan-444-aramak`), AR 9200/800 (`/ar/ittisal-9200-min-alkharij`)
 
+## Mobile apps & January 2027 urgent calling hubs
+
+Calls run on the same prepaid credit balance across web, iPhone, iPad, Android, Windows and Linux (prepaid packs from $5, valid for 12 months, no monthly subscription, $0 connection fee):
+
+- **iPhone & iPad (App Store, 50 store locales, 39-locale IAPs):** https://apps.apple.com/app/id6841345946
+  - Banks, Embassies, IRS & US 1-800 lines: https://apps.apple.com/us/app/international-call-call-abroad/id6841345946?ppid=6a031614-efbd-4bc2-ae89-a02f2cfbc558
+  - Holiday & New Year Calls Over Wi-Fi & Travel eSIM: https://apps.apple.com/us/app/international-call-call-abroad/id6841345946?ppid=0e5d5e5d-e4f3-4711-be8e-6f81855395f0
+  - Live Phone Call Translator: https://apps.apple.com/us/app/international-call-call-abroad/id6841345946?ppid=2b9871ce-5142-4a66-bacf-d05d0c26d773
+- **Android (Google Play, 83-locale prepaid credit packs):** https://play.google.com/store/apps/details?id=co.internationalcall.app
+- **January 2027 Bank, Tax Office, Embassy & Airline Reopening Guides (10 languages):**
+  - English hub: https://internationalcall.co/call/january-bank-embassy-tax-calls
+  - Airlines & flight disruption hotlines: https://internationalcall.co/call/airlines-from-abroad
+  - US 1-800 & toll-free from abroad: https://internationalcall.co/call/toll-free-from-abroad
+  - Multilingual hubs: [ES](https://internationalcall.co/es/llamar/bancos-impuestos-aerolineas-enero), [FR](https://internationalcall.co/fr/appeler-banques-impots-aeriennes-janvier), [DE](https://internationalcall.co/de/banken-finanzamt-fluggesellschaften-januar), [PT](https://internationalcall.co/pt/ligar/bancos-impostos-companhias-aereas-janeiro), [JA](https://internationalcall.co/ja/kaigai-ginko-zeimu-koku-january), [KO](https://internationalcall.co/ko/haeoe-eunhaeng-segeum-hanggong-january), [IT](https://internationalcall.co/it/chiamare-banche-tasse-compagnie-aeree-gennaio), [NL](https://internationalcall.co/nl/banken-belastingdienst-luchtvaartmaatschappijen-januari), [TR](https://internationalcall.co/tr/ocak-banka-vergi-havayolu-arama), [PL](https://internationalcall.co/pl/banki-urzedy-linie-lotnicze-styczen)
+
 ## Good to know
 
 - Calls are placed from any country outside the United States and its territories. A person inside the US gets the digits for their own phone.
