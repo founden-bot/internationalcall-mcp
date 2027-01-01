@@ -1,6 +1,6 @@
 ---
 name: calling-abroad
-description: Find the right overseas number for a bank, airline, embassy or tax office, check whether a domestic toll-free line works abroad, or explain how to dial and estimate the cost of calling a landline or mobile in another country. For planning a call only. Does not place calls, buy credit, handle emergencies or identify private individuals.
+description: Find the right overseas number for a bank, airline, embassy or tax office, help a traveller whose card says to call collect or reverse the charges, check whether a domestic toll-free line works abroad, or explain how to dial and estimate the cost of calling a landline or mobile in another country. For planning a call only. Does not place calls, buy credit, handle emergencies or identify private individuals.
 ---
 
 # Calling from another country
@@ -15,6 +15,17 @@ Use `find_number_for_callers_abroad` or look up the organisation and destination
 https://internationalcall.co/api/v1/lookup?organisation=HMRC%20Self%20Assessment&country=GB
 
 Match the requested service against each entry in `lines`, including `line` and `note`. A contact for lost cards may be wrong for an account enquiry. If several departments fit, explain the choice. When `callableFromBrowser` is false, give the official contact details without offering a browser call. Give the relevant international number, hours in the office's time zone, any holiday exceptions and the organisation's own `sourceUrl`. Check the official page for changes when possible, especially for money or identity matters. If there is no reliable match, say so and direct the caller to the official contact page. Never invent an overseas equivalent.
+
+## When the card says to call collect
+
+Ask which country issued the card and which department is needed. A collect or reverse-charge call requires a telephone operator and the recipient's acceptance. A hotel or mobile carrier can have additional fees. A direct call using prepaid credit is paid by the caller. Never suggest that a browser call is collect or that a bank will reimburse it.
+
+For example, for an RBC credit card issued in Canada, check the credit card desk separately from telephone banking and app support using the lookup above or
+https://internationalcall.co/api/v1/lookup?organisation=RBC&country=CA
+
+Prefer the contact on the card or in the bank's own app. Never ask for a card photo, PIN or verification code. If there is no mobile operator, offer a short request to show a hotel receptionist, with just the public phone number and a question about fees. For example, in Spanish, “¿Me puede ayudar a hacer una llamada internacional por cobrar a este número? Antes de conectar la llamada, dígame si tendré que pagar algo.”
+
+When a department's note includes a translated operator request link, preserve its department fragment. To open it in a requested language, append a slash and one of en, es, fr, de, it, pt, nl, ja, ko, zh or th to that fragment. For instance, a returned link ending in #desk-rbc-credit-collect becomes #desk-rbc-credit-collect/es for a Spanish-speaking operator. Never invent a link or department. If the caller has only data, explain the direct price separately. A browser call cannot present the account holder's registered mobile number.
 
 ## Toll-free numbers
 
