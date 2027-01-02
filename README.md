@@ -72,3 +72,7 @@ Let international guests, patients, university applicants, or clients call your 
 
 - Setup & live office-number rate preview: https://internationalcall.co/business/call-button
 - Zero-JS HTML button, iframe & React embed templates: https://github.com/founden-bot/free-browser-call-button
+
+## About
+
+InternationalCall.co is a browser-to-phone calling service founded by [Yuma Heymans](https://x.com/yumahey), founder of Founden.
